@@ -19,10 +19,12 @@ This is simply a user-readable name for the effect that will appear on the effec
 This is the data that will be sent to the device upon the effect being selected. How this data is formatted is governed by the [input type](#Input-Types) selected.
 
 #### Input Types
-- **Integer**: The payload will be converted into a byte, with each integer being separated by a comma. If one of these integers cannot be converted to a byte, i.e. it is less than 0 or greater than 255, then the effect data will not be sent to the device.
-- **Integer-Char**: This is similar to the integer input where the comma-separated payload will be converted to a byte, however if on of the comma-separated inputs cannot be converted, it will instead be converted to a bytearray of its string values.
+- **Integer**: The payload will be split into integers, separated by commas.
+- **Integer-Char**: This is similar to the integer input however if on of the comma-separated inputs cannot be converted to an integer, it will instead be converted to a string literal.
 - **ArduRGB**: This input type is recommended for most users using the `ArduRGB framework`. It is an extension of the integer-char input type, however it additional message formatting is added to create a valid ArduRGB message.
-- **String**: This input type does not separate inputs by commas, and instead treats the whole input as the entire payload. This payload is converted to a bytearray using the string literal of the payload provided.
+- **String**: This input type does not separate inputs by commas, and instead treats the whole input as the entire string literal payload.
+
+_Keep in mind that formatting rules may slightly differ between communication types. For example, when using serial communication, integers will be converted to bytes, and strings encoded into a bytearray._
 
 ### Effect Type
 
