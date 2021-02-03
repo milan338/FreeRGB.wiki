@@ -1,0 +1,10 @@
+## [[Home | Home]]
+
+### Devices and Strips
+
+- [[Adding and Forgetting Devices | Adding and Forgetting Devices]]
+- [[Selecting Devices and Strips | Selecting Devices and Strips]]
+
+### Effects
+
+- [[Adding Effects | Adding Effects]]
