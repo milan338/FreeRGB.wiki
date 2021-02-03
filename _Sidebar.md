@@ -8,3 +8,4 @@
 ### Effects
 
 - [[Adding Effects | Adding Effects]]
+- [[Editing Effects | Editing Effects]]
