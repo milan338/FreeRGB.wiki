@@ -1,6 +1,6 @@
 The `devices` button is located on the bottom-left corner of the window.
 
-[[/src/assets/icons/ico_devices.png]]
+[[https://github.com/milan338/FreeRGB/blob/master/src/assets/icons/ico_devices.png]]
 
 Right-clicking this button will present a context menu.
 
