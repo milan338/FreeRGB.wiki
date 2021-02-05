@@ -7,7 +7,7 @@ Upon first startup of the application, the effects menu will be void of any effe
 
 ## Adding Effects
 
-Effects can be added using the `add effects`, which will always be present below all effect buttons in the effects menu.
+Effects can be added using the `add effects` button, which will always be present below all effect buttons in the effects menu.
 Clicking this button will provide the user a popup dialogue where the effect can be setup.
 
 ### Effect Name
