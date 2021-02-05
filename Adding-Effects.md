@@ -24,7 +24,7 @@ This is the data that will be sent to the device upon the effect being selected.
 - **ArduRGB**: This input type is recommended for most users using the `ArduRGB framework`. It is an extension of the integer-char input type, however it additional message formatting is added to create a valid ArduRGB message.
 - **String**: This input type does not separate inputs by commas, and instead treats the whole input as the entire string literal payload.
 
-*Keep in mind that formatting rules may slightly differ between communication types. For example, when using serial communication, integers will be converted to bytes, and strings encoded into a bytearray. For more information, please consult the wiki page for the particular communication type.*
+*Keep in mind that formatting rules may slightly differ between communication types. For example, when using serial communication, integers will be converted to bytes, and strings encoded into a bytearray. For more information, please consult the wiki page for the particular message type.*
 
 ### Effect Type
 
