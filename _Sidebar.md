@@ -19,6 +19,7 @@
 ## Developer Wiki
 
 ### Addons
+- [[Communication Interface | Communication Interface]]
 
 ### Additional Resources
 
