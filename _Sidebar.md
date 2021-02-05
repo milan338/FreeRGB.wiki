@@ -19,3 +19,7 @@
 ## Developer Wiki
 
 ### Addons
+
+### Additional Resources
+
+- [[Logging | Logging]]
