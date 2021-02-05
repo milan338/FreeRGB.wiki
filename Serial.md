@@ -15,9 +15,9 @@ Here, all integers separated by commas can be cast to integers, and can be conve
 1234,-80,some_text
 ```
 This message will fail because:
-- `1234` cannot be converted to a byte (>255)
-- `-80` cannot be converted to a byte (<0)
-- `some_text` cannot be cast to int
+- `1234` cannot be converted to a byte (>255).
+- `-80` cannot be converted to a byte (<0).
+- `some_text` cannot be cast to int.
 
 ***
 
@@ -30,10 +30,10 @@ For each input separated by a comma, if the input cannot be converted to a byte 
 50,some_text,-30,1000
 ```
 In this message:
-- `50` can be cast to int and will be converted to a byte (0 < 50 < 255)
-- `some_text` will converted to a byterray using its string literal
-- `-30` will be converted to a bytearray using its string literal (30 < 0)
-- `1000` will be converted to a bytearray using its string literal (1000 > 255)
+- `50` can be cast to int and will be converted to a byte (0 < 50 < 255).
+- `some_text` will converted to a byterray using its string literal.
+- `-30` will be converted to a bytearray using its string literal (30 < 0).
+- `1000` will be converted to a bytearray using its string literal (1000 > 255).
 
 ***
 
