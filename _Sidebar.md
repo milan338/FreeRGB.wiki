@@ -11,3 +11,6 @@
 
 - [[Adding Effects | Adding Effects]]
 - [[Editing Effects | Editing Effects]]
+
+### Message types
+- [[Serial | Serial]]
