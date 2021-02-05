@@ -55,7 +55,7 @@ The first string `'write'` just says that we want to write a message to a device
 
 ## Examples
 
-*In this first example, we'll create an effect that just send the button payload directly to the connected device*
+*In this first example, we'll create an effect that just send the button payload directly to the connected device.*
 
 Firstly, we'll need to create a class with a constructor. This constructor will just be used to store the button payload and button message type, and send the message.
 
@@ -90,7 +90,7 @@ That's it! Now when the user goes to make a new button, they'll have the option 
 
 ***
 
-*In this next example, we'll show the user a colour picker dialogue and tell a connected device to display our colour*
+*In this next example, we'll show the user a colour picker dialogue and tell a connected device to display our colour.*
 
 We'll start this effect similarly to the last one, but with 2 differences this time:
 - The button payload does not matter since the message is based on the colours picked by the user.
