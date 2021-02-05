@@ -1,0 +1,1 @@
+| [License](https://github.com/milan338/FreeRGB/blob/master/LICENSE) | [[Wiki | Home]] | [Code](https://github.com/milan338/FreeRGB) |
