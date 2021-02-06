@@ -1,6 +1,6 @@
 *The following page assumes knowledge of the Python programming language.*
 
-After creating a communication interface, FreeRGB needs to be able to find and add devices using this type of communication.
+After creating a [[communication interface | Communication Interface]], FreeRGB needs to be able to find and add devices using this type of communication.
 
 This is the purpose of FreeRGB's device discovery.
 
