@@ -215,7 +215,7 @@ Here we need to get data from a connected device.
 In this example, a QSerial object has an underlying method `readAll`, and so this is used to obtain the data.
 If no errors are met, this method should return the data read to its caller.
 
-With these next example, we'll be implemented the `getBoardInfo` method.
+With these next example, we'll be implementing the `getBoardInfo` method.
 Some specifics are glossed over in this example, so if you'd like to see the full implementation, please visit the source file.
 ```python
     @staticmethod
