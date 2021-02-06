@@ -4,9 +4,9 @@
 
 Simply put, a communication interface provides a way to take a message, format it, and send it to a connected device.
 
-Using a communication interface, it is possible to add support for a range of devices, from communicating with devices connected over serial, to sending messages to MQTT devices on a network and even existing products such as Yeelight.
+**A communication interface enables the user to control almost any device using any protocol using FreeRGB's interface.**
 
-With a communication interface, it enables the user to control almost any device using any protocol using FreeRGB's interface.
+Using a communication interface, it is possible to add support for a range of devices, from communicating with devices connected over serial, to sending messages to MQTT devices on a network and even existing products such as Yeelight.
 
 Each communication interface is created as a class with at least 5 methods:
 - An `__init__` constructor.
