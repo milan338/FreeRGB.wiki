@@ -92,7 +92,7 @@ Within the `selectDevice` method inside `src/ui/button_actions.py`, you must add
 
 To do this:
 - Import your communication module inside the `selectDevice` method.
-- Add your object to the `comm_objects` dictionary. The key should be the name of the communication type (defined by the device discoverer), and the value should be your communication class.
+- Add your object to the `comm_objects` dictionary. The key should be the name of the communication type (defined by the [[device finder | Device Discovery]]), and the value should be your communication class.
 
 ### Setting the Current Interface
 
