@@ -20,6 +20,7 @@
 
 ### Addons
 - [[Communication Interface | Communication Interface]]
+- [[Device Discovery | Device Discovery]]
 
 ### Additional Resources
 
